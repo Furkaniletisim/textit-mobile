@@ -1,0 +1,6 @@
+{
+  "name": "Textit",
+  "description": "Dark-mode ephemeral messaging app with photo snaps, stories, snapstreaks, group chats, and a modular Bitmoji-style avatar builder.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
